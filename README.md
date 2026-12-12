@@ -10,6 +10,8 @@ product_categories, products, suppliers, sales, purchases, and payments.
 Sales connect customers, products, and employees; payments track
 settlement of each sale.
 
+![Database ERD](portfolio_erd.png)
+
 ## Streamlit App
 - Add a new customer through a form
 - List all customers to verify the insert
